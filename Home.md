@@ -1,4 +1,6 @@
-### Welcome to the easypos (Emma) wiki!  
+### Welcome
+
+This is the online __easyPOS__ (Emma) wiki.   
 
 Please use the pages links on the right hand side to find subjects, I will expand this over the coming days.
 
